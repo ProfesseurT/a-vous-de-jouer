@@ -226,3 +226,12 @@ Pendant les tests, les envois vers facebook.com ont été interceptés dans le n
 **Confirmé par Teddy le 26/11/2026** : après la mise en ligne, accord donné depuis un vrai téléphone, les événements arrivent bien dans le gestionnaire d'événements Meta.
 
 **Pas testable ici** : Safari iOS limite à 7 jours les cookies posés par un script, `_fbp` compris.
+
+## 17/12/2026 · On ne nomme plus Pennylane
+
+**Demande de Teddy** : « on va remplacer partout où on voit Pennylane : envoi de la facture électronique (parle pas, n'affiche pas Pennylane) ».
+
+- Mission 3 (le fisc), le conseil sous l'arme débloquée : « Vitisoft produit vos factures en Factur-X et fait l'envoi de la facture électronique, par une plateforme agréée. » Source : vitisoft.fr, page Facturation électronique (« vos factures partent déjà au bon format (Factur-X) vers une plateforme agréée »).
+- `scripts/build.mjs` refuse désormais le mot dans les sources, comme les tirets cadratins. Prouvé en remettant l'ancienne phrase : le build s'arrête (code 1) ; corrigé, il passe ; `index.html` et `dist/jeu.html` ne contiennent plus le mot.
+- Règle du client mise à jour dans `CLAUDE.md`. Les entrées plus haut de ce journal sont l'historique : laissées telles quelles.
+- Captures 390 et 1440 de l'écran de la mission 3 : le texte tient dans le cadre, sans débordement.

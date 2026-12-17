@@ -2,7 +2,8 @@
 //  - dist/jeu.html : fragment minifié, publié en Artifact claude.ai ;
 //  - index.html    : page complète minifiée, prête pour n'importe quel hébergeur statique.
 // index.html seulement reçoit aussi src/consentement.html (fenêtre de consentement + pixel Meta) : jamais l'Artifact.
-// Refuse tout tiret cadratin ou demi-cadratin (charte du client).
+// Refuse tout tiret cadratin ou demi-cadratin (charte du client), et le nom Pennylane (Teddy, 17/12/2026 : on dit « l'envoi
+// de la facture électronique », on ne nomme pas la plateforme).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -16,6 +17,7 @@ const ccSrc = await readFile(join(root, 'src', 'consentement.html'), 'utf8');
 const fail = msg => { console.error(msg); process.exit(1); };
 for (const [nom, txt] of [['src/jeu.html', src], ['src/consentement.html', ccSrc]]) {
   if (/[\u2013\u2014]/.test(txt)) fail(`Tiret cadratin ou demi-cadratin trouvé dans ${nom} : interdit par la charte.`);
+  if (/pennylane/i.test(txt)) fail(`Le nom Pennylane trouvé dans ${nom} : dire « l'envoi de la facture électronique ».`);
 }
 
 // Un seul <style> et un seul <script> par fichier source : un bloc ajouté à côté serait perdu.

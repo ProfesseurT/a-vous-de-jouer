@@ -26,7 +26,7 @@ Première fois : `npm install`. Après toute modification de `src/jeu.html` ou `
 - « 3 500 comptes Viticode » et « 2 000 domaines chez Vitisoft » : jamais additionnés.
 - Étiquetage : c'est l'information qui est obligatoire, pas le QR code.
 - On dit « les douanes ». Hors UE, c'est un DAE (pas un DAES). DAE et DSA sont deux régimes différents.
-- Vitisoft calcule la DRM (validée dans CIEL), génère DAE et DAES sur GAMMA 2, produit les factures en Factur-X. Il est connecté à Pennylane, plateforme agréée, qui transporte les factures électroniques (Pennylane ne fait jamais la facture). Il envoie le journal des ventes, TVA comprise, dans le logiciel du comptable (arbitrage de Teddy du 21/11/2026 : « TVA mensuelle » validée). Il ne transmet pas la DRM et ne tient pas la comptabilité.
+- Vitisoft calcule la DRM (validée dans CIEL), génère DAE et DAES sur GAMMA 2, produit les factures en Factur-X et les envoie vers une plateforme agréée. On dit « l'envoi de la facture électronique » ; on ne nomme jamais la plateforme : le nom Pennylane ne s'affiche pas et ne se dit pas dans le jeu (Teddy, 17/12/2026 ; `scripts/build.mjs` refuse le mot dans les sources). Il envoie le journal des ventes, TVA comprise, dans le logiciel du comptable (arbitrage de Teddy du 21/11/2026 : « TVA mensuelle » validée). Il ne transmet pas la DRM et ne tient pas la comptabilité.
 - Téléphone d'abord : plein écran, gestes, aucun bouton.
 - Le bureau : ni prix, ni date, ni « IA ».
 - Teddy pousse lui-même sur git ; rien n'est publié publiquement sans son accord.
