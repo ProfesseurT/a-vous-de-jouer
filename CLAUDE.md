@@ -29,7 +29,7 @@ Première fois : `npm install`. Après toute modification de `src/jeu.html` ou `
 - Vitisoft calcule la DRM (validée dans CIEL), génère DAE et DAES sur GAMMA 2, produit les factures en Factur-X et les envoie vers une plateforme agréée. On dit « l'envoi de la facture électronique » ; on ne nomme jamais la plateforme : le nom Pennylane ne s'affiche pas et ne se dit pas dans le jeu (Teddy, 17/12/2026 ; `scripts/build.mjs` refuse le mot dans les sources). Il envoie le journal des ventes, TVA comprise, dans le logiciel du comptable (arbitrage de Teddy du 21/11/2026 : « TVA mensuelle » validée). Il ne transmet pas la DRM et ne tient pas la comptabilité.
 - Téléphone d'abord : plein écran, gestes, aucun bouton.
 - Le bureau : ni prix, ni date, ni « IA ».
-- Teddy pousse lui-même sur git ; rien n'est publié publiquement sans son accord.
+- Claude pousse lui-même sur `main` (décision de Teddy du 18/12/2026 : « c'est toi qui pousse »), après `npm run build` sans erreur ; chaque push met le jeu en ligne. Publier ailleurs (autre site, autre dépôt) reste soumis à l'accord de Teddy.
 
 ## Conception (pour reprendre le code)
 

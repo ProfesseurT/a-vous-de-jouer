@@ -235,3 +235,8 @@ Pendant les tests, les envois vers facebook.com ont été interceptés dans le n
 - `scripts/build.mjs` refuse désormais le mot dans les sources, comme les tirets cadratins. Prouvé en remettant l'ancienne phrase : le build s'arrête (code 1) ; corrigé, il passe ; `index.html` et `dist/jeu.html` ne contiennent plus le mot.
 - Règle du client mise à jour dans `CLAUDE.md`. Les entrées plus haut de ce journal sont l'historique : laissées telles quelles.
 - Captures 390 et 1440 de l'écran de la mission 3 : le texte tient dans le cadre, sans débordement.
+
+## 18/12/2026 · Claude pousse lui-même
+
+**Décision de Teddy** : « non tu changes cette loi : c'est toi qui pousse ». Avant : « Teddy pousse lui-même sur git ». Claude pousse sur `main` après un build sans erreur (chaque push met le jeu en ligne) ; publier ailleurs reste soumis à l'accord de Teddy. Premier envoi : le correctif Pennylane du 17/12.
+
