@@ -22,7 +22,7 @@ Première fois : `npm install`. Après toute modification de `src/jeu.html` ou `
 
 - **Jamais de tiret cadratin ni de demi-cadratin**, nulle part (le build bloque).
 - **Règle de vérité** : chaque date, chiffre ou promesse produit affiché dans le jeu est vérifié à sa source. Fiche de faits du 21/11/2026 résumée dans `JOURNAL.md`.
-- Registre phyto : jamais « vous êtes en règle » ; pas de nom d'appli inventé ; pas de concurrent nommé ; l'appli ouvre le 1er janvier 2027 (ne pas la décrire comme disponible avant) ; prévente 4,99 € HT/mois jusqu'au 31/12/2026, ensuite 9,99 € HT/mois. Le jeu bascule seul ses textes après le 31/12/2026 (`EN_PREVENTE`).
+- Registre phyto : jamais « vous êtes en règle » ; notre appli s'appelle « Soluphyto » (Teddy, 23/12/2026) ; « registre phyto » reste le nom de l'obligation ; pas de concurrent nommé ; l'appli ouvre le 1er janvier 2027 (ne pas la décrire comme disponible avant) ; prévente 4,99 € HT/mois jusqu'au 31/12/2026, ensuite 9,99 € HT/mois. Le jeu bascule seul ses textes après le 31/12/2026 (`EN_PREVENTE`).
 - « 3 500 comptes Viticode » et « 2 000 domaines chez Vitisoft » : jamais additionnés.
 - Étiquetage : c'est l'information qui est obligatoire, pas le QR code.
 - On dit « les douanes ». Hors UE, c'est un DAE (pas un DAES). DAE et DSA sont deux régimes différents.
@@ -35,7 +35,7 @@ Première fois : `npm install`. Après toute modification de `src/jeu.html` ou `
 
 - Écran interne 256 x 224 sur ordinateur et tablette ; sur téléphone, adapté à la forme de l'écran pour le remplir (`setRes`), sans boutons, aux gestes. Partout, l'outil se choisit tout seul selon la couleur de l'ennemi visé (`autoWeapon`) : ni touches 1 2 3, ni boutons d'outil (retour de Teddy du 26/11 : « pas jouable sinon »). Agrandi sans lissage, à l'échelle entière : chaque pixel du jeu couvre un nombre entier de pixels physiques (5 x 5 sur iPhone), la taille interne s'ajuste pour remplir l'écran (`fit`, `scanlines`). Vue pseudo-3D : 5 allées (`LANE_X`), rangs de vigne entre elles, caméra à 3 m, joueur à 8 m devant (`PZ`).
 - Personnage au choix sur l'accueil : vigneron ou vigneronne (`SPR.heroes`, choix mémorisé dans le navigateur). Textes neutres ou accordés : jamais « le vigneron » seul.
-- Une couleur = un outil : rose Viticode, orange Vitisoft, cyan Registre phyto, blanc n'importe lequel. Le bureau = bombe qui range l'écran.
+- Une couleur = un outil : rose Viticode, orange Vitisoft, cyan Soluphyto, blanc n'importe lequel. Le bureau = bombe qui range l'écran.
 - Barrières NORME (4 rangs sur 5, un trou) : au choix, passer par le trou (sûr) ou sauter par-dessus (saut à placer environ 0,15 à 0,55 s avant, bonus 150 €). Retour de Teddy du 21/11. Barrière de 18 px, franchie si le saut dépasse 85 % de sa hauteur, même règle que les dossiers au sol.
 - Apparition des obligations à 32 m devant le vigneron (`SPAWN_Z = 40`, environ 3 s pour réagir) : retour de Teddy du 21/11, à 56 m le jeu était trop facile. Le tutoriel est décrit en distance d'arrivée, il suit tout seul ce réglage.
 - Étoiles de retard : chaque obligation qui passe ajoute une étoile (une seule par nuée). À 5, « contrôle » : une grappe de sérénité en moins et les étoiles repartent à zéro (retour de Teddy du 21/11 : perdre la partie à 5 étoiles était trop dur, on ne peut pas tout attraper). 3 éliminations ou 6 s sans faute retirent une étoile. On ne perd que par la sérénité.

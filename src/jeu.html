@@ -181,7 +181,7 @@ textarea.share{width:100%;box-sizing:border-box;min-height:84px;background:var(-
     <div class="legend">
       <span><i style="background:#ff3d8b"></i>Rose : Viticode</span>
       <span><i style="background:#ff8a3d"></i>Orange : Vitisoft</span>
-      <span><i style="background:#4fe3ff"></i>Cyan : Registre phyto</span>
+      <span><i style="background:#4fe3ff"></i>Cyan : Soluphyto</span>
       <span><i style="background:#ffffff"></i>Blanc : n'importe quel outil</span>
     </div>
     <p class="small">Chaque obligation qui vous échappe ajoute une <strong>étoile de retard</strong>. À cinq étoiles, c'est le <strong>contrôle</strong> : une grappe de sérénité en moins. Sans sérénité, c'est perdu. Une barrière <strong>NORME</strong> ? Sautez par-dessus (bonus) ou passez par le trou.</p>
@@ -231,7 +231,7 @@ textarea.share{width:100%;box-sizing:border-box;min-height:84px;background:var(-
     </div>
     <div class="promo">
       <p class="small" id="ov-promo-txt"></p>
-      <a class="btn-ghost" id="ov-promo-link" target="_blank" rel="noopener"><span id="ov-promo-lab">Voir le registre phyto</span><span class="sr"> (nouvel onglet)</span></a>
+      <a class="btn-ghost" id="ov-promo-link" target="_blank" rel="noopener"><span id="ov-promo-lab">Voir Soluphyto</span><span class="sr"> (nouvel onglet)</span></a>
     </div>
   </div>
 </section>
@@ -276,7 +276,7 @@ const WEAPONS = [
     desc:"Génère vos QR codes nutritionnels, gratuitement. 3 500 comptes." },
   { name:'VITISOFT', short:'VITISOFT', c:'#ff8a3d',
     desc:"Calcule votre DRM depuis vos ventes et vos stocks (vous la validez dans CIEL) et génère vos DAE et DAES sur GAMMA 2 depuis vos factures. 2 000 domaines." },
-  { name:'REGISTRE PHYTO', short:'REGISTRE', c:'#4fe3ff',
+  { name:'SOLUPHYTO', short:'SOLUPHYTO', c:'#4fe3ff',
     desc:"Notre application, ouverture le 1er janvier 2027 : traitements saisis sur le téléphone, même sans réseau, au format du ministère." },
 ];
 
@@ -310,7 +310,7 @@ const MISSIONS = [
     mix:[['carnet',4],['stat',2],['classeur',1],['tva',1],['drm',1],['label',1]],
     fact:"Le 1er janvier 2027, le registre phyto passe au format numérique. Le papier reste toléré jusqu'en 2029, à convertir en numérique avant le 31 janvier de l'année suivante. À conserver au moins 5 ans.",
     unlock:{ w:2 },
-    tip:'<b style="color:#8deeff">Les ennemis cyan</b> ne craignent que le Registre phyto, choisi tout seul lui aussi. Et tout ce que vous avez appris avant.',
+    tip:'<b style="color:#8deeff">Les ennemis cyan</b> ne craignent que Soluphyto, choisi tout seul lui aussi. Et tout ce que vous avez appris avant.',
     radio:'RADIO RANG FM · PREMIER JANVIER',
     sms:[["LA CUMA","On traite chez toi jeudi. Tu notes ?"],["LE CHEF DE CULTURE","On traite demain matin si le vent tombe."]] },
 ];
@@ -677,7 +677,7 @@ function makeIcons(){
     R(0, 2, 20, 14, P.ink); R(1, 3, 18, 12, '#ff8a3d'); R(2, 4, 16, 10, '#2a0f3f');
     R(4, 10, 2, 3, '#ffb27a'); R(7, 7, 2, 6, '#ff8a3d'); R(10, 9, 2, 4, '#ffb27a'); R(13, 5, 2, 8, '#ff3d8b'); R(3, 13, 14, 1, '#c9b6e0');
     R(8, 16, 4, 2, P.ink); R(5, 18, 10, 2, P.ink); R(6, 18, 8, 1, '#ff8a3d'); I.w1 = cv; }
-  // téléphone (Registre phyto)
+  // téléphone (Soluphyto)
   { const [cv, c] = mk(20, 20); const R = (x, y, w, h, col) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
     R(5, 0, 10, 20, P.ink); R(6, 1, 8, 18, '#4fe3ff'); R(7, 3, 6, 13, '#0f3a4a'); R(8, 2, 4, 1, P.ink); R(9, 17, 2, 1, P.ink);
     R(8, 5, 4, 1, '#6ff0ff'); R(8, 7, 3, 1, '#6ff0ff'); R(8, 9, 4, 1, '#6ff0ff');
@@ -1107,7 +1107,7 @@ function buildScript(mi){
     hint(96, 'LA {o}TVA{/} ? {o}VITISOFT{/} L\'ENVOIE DANS LE JOURNAL DES VENTES DE VOTRE COMPTABLE.', 3.8);
   } else if (mi === 3){
     ent(64, 'carnet', 'p');
-    hint(14, 'NOUVEAU : {c}REGISTRE PHYTO{/}, CHOISI TOUT SEUL CONTRE LES ENNEMIS CYAN.', 4);
+    hint(14, 'NOUVEAU : {c}SOLUPHYTO{/}, CHOISI TOUT SEUL CONTRE LES ENNEMIS CYAN.', 4);
     ent(96, 'stat', 1);
     hint(66, '{c}STAT\'PHYTO{/} VOUS SUIT : ELLE DEVIENT ANNUELLE EN 2028.', 3.6);
   }
@@ -1686,15 +1686,15 @@ function gameOver(cause){
 }
 function fillPromo(){
   if (EN_PREVENTE){
-    $('ov-promo-txt').innerHTML = 'Dans la vraie vie, le registre phyto passe au numérique le <strong>1er janvier 2027</strong>. Notre application ouvre ce jour-là, en prévente jusqu\'au 31 décembre 2026 à <strong>4,99 € HT par mois</strong>.';
+    $('ov-promo-txt').innerHTML = 'Dans la vraie vie, le registre phyto passe au numérique le <strong>1er janvier 2027</strong>. Notre application, Soluphyto, ouvre ce jour-là, en prévente jusqu\'au 31 décembre 2026 à <strong>4,99 € HT par mois</strong>.';
     $('ov-promo-lab').textContent = 'Réserver mon tarif';
-    $('win-promo-txt').textContent = 'Le registre phyto passe au format numérique le 1er janvier 2027, et notre application ouvre ce jour-là. Saisie sur le téléphone, même sans réseau, au format du ministère. Prévente jusqu\'au 31 décembre 2026 :';
+    $('win-promo-txt').textContent = 'Le registre phyto passe au format numérique le 1er janvier 2027, et notre application, Soluphyto, ouvre ce jour-là. Saisie sur le téléphone, même sans réseau, au format du ministère. Prévente jusqu\'au 31 décembre 2026 :';
     $('win-price').hidden = false; $('win-price-sub').hidden = false; $('win-cta-lab').textContent = 'Réserver mon tarif';
   } else {
-    $('ov-promo-txt').innerHTML = 'Dans la vraie vie, le registre phyto est au format numérique depuis le <strong>1er janvier 2027</strong>. Notre application aussi.';
-    $('ov-promo-lab').textContent = 'Découvrir le registre phyto';
-    $('win-promo-txt').textContent = 'Le registre phyto est au format numérique depuis le 1er janvier 2027. Notre application : saisie sur le téléphone, même sans réseau, au format du ministère.';
-    $('win-price').hidden = true; $('win-price-sub').hidden = true; $('win-cta-lab').textContent = 'Découvrir le registre phyto';
+    $('ov-promo-txt').innerHTML = 'Dans la vraie vie, le registre phyto est au format numérique depuis le <strong>1er janvier 2027</strong>. Notre application s\'appelle Soluphyto.';
+    $('ov-promo-lab').textContent = 'Découvrir Soluphyto';
+    $('win-promo-txt').textContent = 'Le registre phyto est au format numérique depuis le 1er janvier 2027. Notre application, Soluphyto : saisie sur le téléphone, même sans réseau, au format du ministère.';
+    $('win-price').hidden = true; $('win-price-sub').hidden = true; $('win-cta-lab').textContent = 'Découvrir Soluphyto';
   }
   $('ov-promo-link').href = LP_URL; $('win-cta').href = LP_URL;
 }

@@ -240,3 +240,7 @@ Pendant les tests, les envois vers facebook.com ont été interceptés dans le n
 
 **Décision de Teddy** : « non tu changes cette loi : c'est toi qui pousse ». Avant : « Teddy pousse lui-même sur git ». Claude pousse sur `main` après un build sans erreur (chaque push met le jeu en ligne) ; publier ailleurs reste soumis à l'accord de Teddy. Premier envoi : le correctif Pennylane du 17/12.
 
+
+## 23/12/2026 · Soluphyto
+
+**Demande de Teddy** : « dans Solugame et a vous de jouer : le registre s'appelle soluphyto ». L'arme cyan, son indice, l'écran Commandes, la consigne de la mission 4 et les encarts de prévente disent « Soluphyto » ; « registre phyto » reste le nom de l'obligation. Vérifié à 390 px : la consigne de la mission 4 et le bandeau du jeu.
